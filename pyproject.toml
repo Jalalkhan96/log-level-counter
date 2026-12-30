@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-level-counter"
+version = "0.1.0"
+description = "Count severity levels in a log file"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+log-level-counter = "log_level_counter.cli:main"
+
+[tool.setuptools]
+packages = ["log_level_counter"]
